@@ -1,119 +1,145 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0969DA,100:00C2FF&height=220&section=header&text=Ali%20Suntur&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20%E2%80%A2%20Software%20%E2%80%A2%20Intelligent%20Systems&descAlignY=55&descSize=18"/>
+# Merhaba, ben Ali Suntur 👋
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&lines=Management+Information+Systems+Graduate;Computer+Engineering+Minor;Data+%26+Business+Analytics;Backend+Development+%7C+.NET+%7C+Python;AI+%26+Decision+Support+Systems;Building+software+for+real-world+problems." alt="Typing SVG" />
-</a>
+### Yönetim Bilişim Sistemleri | Bilgisayar Mühendisliği Yan Dal
 
-<br/>
+**Data Analytics · Business Analysis · Software Development · Enterprise Systems**
 
-<a href="https://github.com/alisuntur">
-  <img src="https://komarev.com/ghpvc/?username=alisuntur&style=for-the-badge&color=0969da&label=PROFILE+VIEWS"/>
-</a>
+Veri, yazılım ve iş süreçlerinin kesiştiği alanlarda çalışmayı,
+gerçek problemlere analitik ve teknoloji odaklı çözümler geliştirmeyi seviyorum.
+
+<br>
+
+[![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-Junior%20Positions-36765B?style=for-the-badge)](#kariyer-odağım)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bağlantı%20Kur-315E89?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alisuntur)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Göz%20At-334155?style=for-the-badge&logo=githubpages&logoColor=white)](https://alisuntur.github.io/)
 
 </div>
 
 ---
 
-## `> whoami`
+## 👨‍💻 Hakkımda
 
-```yaml
-name: Ali Suntur
-location: Antalya, Türkiye
-
-education:
-  degree: Management Information Systems
-  minor: Computer Engineering
-  university: Pamukkale University
-  graduation: 2026
-
-focus:
-  - Data & Business Analytics
-  - Backend Development
-  - Artificial Intelligence
-  - Decision Support Systems
-  - ERP & Enterprise Applications
-
-currently_building:
-  - Data-driven business applications
-  - Backend systems with .NET & Python
-  - AI-assisted decision support solutions
+```text
+🎓 Pamukkale Üniversitesi - Yönetim Bilişim Sistemleri (2022-2026)
+🎓 Bilgisayar Mühendisliği - Yan Dal
+📚 Genel Not Ortalaması: 3.32 / 4.00
+✈️ Fraport TAV Antalya Havalimanı - Bilgi İşlem Stajı
+⚙️ Fraport TAV Antalya Havalimanı - Teknik Otomasyon Stajı
+📊 Veri analizi, iş zekâsı ve raporlama
+💻 Web, mobil ve backend uygulama geliştirme
+🧠 Makine öğrenmesi ve karar destek sistemleri
+🏢 ERP, kurumsal sistemler ve dijital dönüşüm
+🔎 Junior / Entry-Level pozisyonlara açığım
 ```
 
-I enjoy working at the intersection of **business, data and software engineering** — turning real operational problems into useful software and measurable insights.
+İşletme ve bilişim disiplinlerini bir araya getiren eğitim
+geçmişim sayesinde teknolojiyi yalnızca yazılım geliştirme
+açısından değil, iş süreçleri, operasyonel verimlilik ve
+karar alma mekanizmaları açısından da değerlendiriyorum.
 
-My background combines **Management Information Systems** with a **Computer Engineering minor**, giving me both the business perspective and the technical foundation to build end-to-end solutions.
-
----
-
-## ⚡ What I Work With
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,cs,js,ts,dart,sql&theme=dark" />
-
-### Backend & Web
-
-<img src="https://skillicons.dev/icons?i=dotnet,fastapi,react,vite,tailwind,flutter&theme=dark" />
-
-### Data & Databases
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" />
-
-### Tools & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,visualstudio&theme=dark" />
-
-</div>
+Gerçek sektör problemlerini ele alan, ölçülebilir sonuçlar
+üreten ve iş süreçlerine katkı sağlayan projeler geliştirmeye
+odaklanıyorum.
 
 ---
 
-# 🚀 Featured Work
+## 🎯 Kariyer Odağım
+
+| Alan | Çalışma ve ilgi konularım |
+| :--- | :--- |
+| 📊 Data Analytics | Veri analizi, SQL, KPI, dashboard ve raporlama |
+| 📈 Business Analysis | Gereksinim analizi, süreç analizi, karar destek |
+| 🏢 Enterprise Systems | ERP, operasyon yönetimi, dijital dönüşüm |
+| 💻 Software Development | Backend, REST API, web ve mobil uygulamalar |
+| 🧠 Artificial Intelligence | Makine öğrenmesi, tahminleme, optimizasyon |
+| 🖥️ Information Technology | IT Support, Helpdesk, kurumsal IT operasyonları |
+
+---
+
+## 🚀 Öne Çıkan Projelerim
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌾 TarımZeka
+### 🌱 TarımZeka
 
-**AI-powered Agricultural Decision Support Platform**
+**Makine Öğrenmesi ve Tarımsal Karar Destek Sistemi**
 
-A data-driven platform designed to support agricultural production and consumption decisions.
+Lisans bitirme projem kapsamında geliştirdiğim,
+tarımsal veriler üzerinden tahminleme ve karar destek
+süreçleri sunan web ve mobil uygulama.
 
-`Python` `FastAPI` `React` `PostgreSQL` `Flutter`  
-`XGBoost` `Ridge Regression` `AHP`
+**Kullandığım teknolojiler**
 
-**Highlights**
+`Python` `XGBoost` `Ridge` `AHP` `FastAPI`
+`React` `Flutter` `PostgreSQL`
 
-- Agricultural production forecasting
-- Consumption forecasting
-- Multi-criteria decision support
-- TÜİK + ERA5 data integration
-- Web and mobile architecture
-- ML-powered analytics
+**Proje kapsamında**
+
+- Çok kaynaklı veri entegrasyonu
+- Keşifsel veri analizi (EDA)
+- Özellik mühendisliği
+- Makine öğrenmesi
+- Tarımsal tahminleme
+- Çok kriterli karar verme
+- Model performans değerlendirmesi
+- Web ve mobil uygulama geliştirme
+
+**Model sonuçları**
+
+| Metrik | Sonuç |
+| :--- | ---: |
+| R² | 0.9205 |
+| SMAPE | %21.02 |
+| WAPE | %21.82 |
+| Backtest Top-1 | %82.72 |
+| Backtest Top-3 | %98.52 |
+
+[**Web & Data Repository →**](https://github.com/alisuntur/tarimzeka)
+
+[**Mobile Repository →**](https://github.com/alisuntur/tarimzekamobil)
 
 </td>
 
 <td width="50%" valign="top">
 
-### ✈️ Airport IT Ops Analytics
+### ⚙️ TechOps Management System
 
-**IT Operations & SLA Analytics Platform**
+**Teknik Operasyon ve Bakım Yönetim Sistemi**
 
-Analytics project focused on airport IT support operations and service management.
+Fraport TAV Antalya Havalimanı'ndaki teknik otomasyon
+stajım kapsamında geliştirdiğim operasyon ve bakım
+yönetim uygulaması.
 
-`Python` `Pandas` `Streamlit` `Plotly`
+**Kullandığım teknolojiler**
 
-**Highlights**
+`C#` `.NET 9` `ASP.NET Core Web API`
+`React` `TypeScript` `EF Core`
+`PostgreSQL` `Docker`
 
-- 10K+ synthetic IT service tickets
-- SLA performance monitoring
-- Incident and asset analytics
-- Operational dashboards
-- KPI-driven reporting
+**Proje kapsamında**
+
+- Arıza yönetimi
+- Planlı bakım yönetimi
+- Teknik ekipman yönetimi
+- Test süreçleri
+- Vardiya devir işlemleri
+- Lokasyon yönetimi
+- Bildirim sistemi
+- JWT kimlik doğrulama
+- Audit log kayıtları
+- Entegrasyon testleri
+- Docker ile dağıtım
+
+**Odak noktası**
+
+Teknik operasyonların izlenebilirliği,
+süreç standardizasyonu ve merkezi yönetimi.
+
+[**Projeyi incele →**](https://github.com/alisuntur/staj-project)
 
 </td>
 </tr>
@@ -121,46 +147,103 @@ Analytics project focused on airport IT support operations and service managemen
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 Technical Automation OMS
+### ✈️ Airport IT Operations Analytics
 
-**Operations & Maintenance Management System**
+**IT Operasyonları ve Hizmet Performansı Analizi**
 
-Developed during my technical automation internship at Antalya Airport.
+Havalimanı bilgi işlem operasyonları senaryosu
+üzerinden geliştirdiğim veri analizi ve
+interaktif raporlama projesi.
 
-`ASP.NET Core` `.NET 9` `React 19`  
-`TypeScript` `PostgreSQL` `Docker`
+**Kullandığım teknolojiler**
 
-**Modules**
+`Python` `Pandas` `Streamlit` `Plotly`
 
-- Fault management
-- Preventive maintenance
-- Test planning
-- Shift handover
-- Notifications
-- Audit logging
-- JWT authentication
+**Veri seti**
+
+10.000 IT destek talebi
+
+**Proje kapsamında**
+
+- IT destek taleplerinin analizi
+- SLA performans ölçümü
+- Çözüm sürelerinin incelenmesi
+- Talep kategorilerinin analizi
+- Operasyonel KPI takibi
+- İnteraktif dashboard
+- Performans raporlaması
+
+**Odak noktası**
+
+Veriye dayalı IT hizmet yönetimi ve
+operasyonel performans değerlendirmesi.
+
+[**Projeyi incele →**](https://github.com/alisuntur/airport-it-operations-analytics-dashboard)
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🚗 RentOps
+### 📦 Inventory Management System
 
-**Rental Operations Management Platform**
+**Stok ve Envanter Yönetim Sistemi**
 
-A native-first operations platform designed around real rental workflows.
+İşletmelerin ürün ve stok hareketlerini
+merkezi olarak yönetebilmesi amacıyla
+geliştirdiğim web uygulaması.
 
-`Rust` `Tauri` `TypeScript` `SQLite`
+**Kullandığım teknolojiler**
 
-**Current capabilities**
+`React` `Node.js` `PostgreSQL`
 
-- Reservation lifecycle
-- Availability engine
-- Buffered conflict detection
-- Vehicle assignment
-- Authorization
-- Audit trail
-- Transaction-safe operations
+**Proje kapsamında**
+
+- Ürün yönetimi
+- Stok ve envanter takibi
+- İlişkisel veritabanı tasarımı
+- CRUD işlemleri
+- İstemci-sunucu mimarisi
+- İş süreçlerinin dijitalleştirilmesi
+
+**Odak noktası**
+
+Stok kontrolü, veri bütünlüğü ve
+operasyonel süreçlerin yönetimi.
+
+[**Projeyi incele →**](https://github.com/alisuntur/inventory-management-system)
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+### 🚚 Eco-Route — Route Optimization
+
+**Yöneylem Araştırması ve Rota Optimizasyonu**
+
+Gezgin Satıcı Problemi (Traveling Salesman Problem)
+üzerinden rota optimizasyonunu ele aldığım çalışma.
+
+**Kullandığım teknolojiler**
+
+`Python` `Google OR-Tools` `TSP` `Optimization`
+
+**Proje kapsamında**
+
+- Matematiksel problem modelleme
+- Rota optimizasyonu
+- Mesafe minimizasyonu
+- Kombinatoryal optimizasyon
+- Algoritmik problem çözme
+- Operasyon araştırması
+
+**Odak noktası**
+
+Lojistik ve operasyon süreçlerinde kaynakların
+verimli kullanılmasına yönelik optimizasyon yöntemleri.
+
+[**Projeyi incele →**](https://github.com/alisuntur/TSP-OR-Tools)
 
 </td>
 </tr>
@@ -168,151 +251,239 @@ A native-first operations platform designed around real rental workflows.
 
 ---
 
-## 🧠 Areas I'm Exploring
+## 🛠️ Kullandığım Teknolojiler
+
+### Programlama Dilleri
+
+![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-EAB308?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square&logo=postgresql&logoColor=white)
+![C](https://img.shields.io/badge/C-64748B?style=flat-square&logo=c&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+### Veri Analizi ve İş Zekâsı
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-46759E?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-475569?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-426782?style=flat-square)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-C24141?style=flat-square&logo=streamlit&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-EAB308?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-E07830?style=flat-square&logo=jupyter&logoColor=white)
+
+### Makine Öğrenmesi ve Optimizasyon
+
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-2563EB?style=flat-square)
+![SciPy](https://img.shields.io/badge/SciPy-455A96?style=flat-square&logo=scipy&logoColor=white)
+![Statsmodels](https://img.shields.io/badge/Statsmodels-334155?style=flat-square)
+![AHP](https://img.shields.io/badge/AHP-36765B?style=flat-square)
+![OR Tools](https://img.shields.io/badge/Google%20OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white)
+
+### Backend Geliştirme
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square)
+![EF Core](https://img.shields.io/badge/Entity%20Framework%20Core-6B4FBB?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-417E38?style=flat-square&logo=nodedotjs&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-334155?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-475569?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+### Frontend ve Mobil Geliştirme
+
+![React](https://img.shields.io/badge/React-155E75?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-222222?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-027DFD?style=flat-square&logo=flutter&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-B45330?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css3&logoColor=white)
+
+### Veritabanı Sistemleri
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-9F3030?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-36765B?style=flat-square&logo=supabase&logoColor=white)
+![DBeaver](https://img.shields.io/badge/DBeaver-675547?style=flat-square&logo=dbeaver&logoColor=white)
+
+### DevOps ve Geliştirme Araçları
+
+![Git](https://img.shields.io/badge/Git-C85C3C?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292E?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Dokploy](https://img.shields.io/badge/Dokploy-334155?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-DC6435?style=flat-square&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square)
+
+---
+
+## 🏢 Profesyonel Deneyim
+
+### ✈️ Fraport TAV Antalya Havalimanı
+
+**Teknik Otomasyon Stajyeri | Ağustos - Eylül 2026**
+
+Teknik otomasyon, enerji yönetimi ve havalimanı
+operasyonlarında kullanılan sistemleri inceleme,
+teknik süreçlere yönelik yazılım geliştirme
+fırsatı buldum.
+
+**Deneyim ve gözlem alanlarım**
+
+- Bina yönetim sistemleri (BMS)
+- SCADA ve otomasyon sistemleri
+- Enerji yönetimi ve kritik altyapılar
+- Teknik bakım ve arıza süreçleri
+- Jeneratör ve UPS sistemleri
+- Teknik operasyonların dijitalleştirilmesi
+- Kurumsal bilgi güvenliği ve ISO 27001 süreçleri
+- Operasyon yönetim yazılımı geliştirme
+
+`BMS` `SCADA` `Automation` `Energy Management`
+`Operational Technology` `Software Development`
+
+---
+
+### ✈️ Fraport TAV Antalya Havalimanı
+
+**Bilgi İşlem Stajyeri | Ağustos - Eylül 2024**
+
+Kurumsal bilgi işlem altyapısı ve son kullanıcı
+teknik destek süreçlerinde deneyim kazandım.
+
+**Deneyim alanlarım**
+
+- Son kullanıcı teknik desteği
+- Donanım ve yazılım sorunlarının giderilmesi
+- Kurumsal IT operasyonları
+- Bilgisayar ve çevre birimleri
+- Ağ ve sistem altyapısı
+
+`IT Support` `Helpdesk` `Troubleshooting`
+`IT Infrastructure` `Technical Support`
+
+---
+
+### 🏛️ Pamukkale Üniversitesi
+
+**SKS Destek Birimi - Part-Time | Kasım 2025 - Mayıs 2026**
+
+Üniversitenin Sağlık, Kültür ve Spor Daire Başkanlığı
+bünyesinde destek biriminde görev aldım.
+
+**Deneyim alanlarım**
+
+- Envanter ve depo sayımı
+- Excel ile veri düzenleme
+- Kayıt ve takip işlemleri
+- İdari ve operasyonel süreçlere destek
+
+`Microsoft Excel` `Inventory` `Data Management`
+`Operational Support`
+
+---
+
+## 📊 Veri Analizi ve İş Analizi Yaklaşımım
+
+Bir veri analizi projesinde yalnızca teknik çıktılara
+değil, elde edilen sonuçların işletmeler için
+ne ifade ettiğine de odaklanıyorum.
+
+```mermaid
+flowchart LR
+    A[İş Problemi] --> B[Veri Toplama]
+    B --> C[Veri Temizleme]
+    C --> D[Veri Analizi]
+    D --> E[Modelleme]
+    D --> F[Görselleştirme]
+    E --> G[İş İçgörüleri]
+    F --> G
+    G --> H[Karar Destek]
+```
+
+**Çalışma ve ilgi alanlarım**
+
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Transformation
+- KPI & Performance Analysis
+- Dashboard Development
+- Business Intelligence
+- Predictive Analytics
+- Business Process Analysis
+- Requirements Analysis
+- Decision Support Systems
+- Operational Analytics
+- Optimization
+
+---
+
+## 🌐 İlgilendiğim Sektörler
+
+![Aviation](https://img.shields.io/badge/Aviation-1E3A5F?style=for-the-badge)
+![Tourism](https://img.shields.io/badge/Tourism%20%26%20Hospitality-36765B?style=for-the-badge)
+![Enterprise](https://img.shields.io/badge/Enterprise%20Technology-475569?style=for-the-badge)
+![Energy](https://img.shields.io/badge/Energy%20%26%20Automation-B58B35?style=for-the-badge)
+![Finance](https://img.shields.io/badge/Banking%20%26%20Finance-334155?style=for-the-badge)
+![Software](https://img.shields.io/badge/Software%20%26%20IT-2563EB?style=for-the-badge)
+
+---
+
+## 📚 Şu Sıralar
 
 ```text
-Data Analytics
-│
-├── Python / Pandas
-├── SQL
-├── Business Intelligence
-└── Decision Support
-        │
-        ▼
-Artificial Intelligence
-│
-├── Machine Learning
-├── Forecasting
-├── Optimization
-└── Intelligent Applications
-        │
-        ▼
-Software Engineering
-│
-├── ASP.NET Core
-├── FastAPI
-├── React / TypeScript
-├── PostgreSQL
-└── Docker
-```
+ÖĞRENİYORUM
+├── İleri SQL ve veri analizi
+├── Power BI ve iş zekâsı
+├── ASP.NET Core ve backend mimarileri
+└── ERP ve kurumsal iş süreçleri
 
-My long-term interests include **Machine Learning, Reinforcement Learning, intelligent enterprise systems and applied decision-support research**.
+GELİŞTİRİYORUM
+├── Sektör odaklı veri analizi projeleri
+├── İnteraktif dashboard ve raporlama uygulamaları
+├── Web ve mobil uygulamalar
+└── Profesyonel portfolyom
 
----
+ARAŞTIRIYORUM
+├── Makine öğrenmesi ve tahminleme
+├── İş analizi ve karar destek sistemleri
+├── Yapay zekâ ve dijital dönüşüm
+├── Operasyon araştırması ve optimizasyon
+└── Akademik araştırma ve yüksek lisans
 
-## 🛫 Experience Snapshot
-
-```diff
-+ Technical Automation Intern
-  Fraport TAV Antalya Airport
-
-+ IT Support Intern
-  Fraport TAV Antalya Airport
-
-+ Management Information Systems Graduate
-  Pamukkale University
-
-+ Computer Engineering Minor
-  Pamukkale University
-```
-
-My airport experience introduced me to both **enterprise IT operations** and **industrial/technical automation environments**, including operational systems, SCADA-related infrastructure, maintenance workflows and information security practices.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=alisuntur&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alisuntur&layout=compact&theme=github_dark&hide_border=true&langs_count=8"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img width="90%" src="https://streak-stats.demolab.com?user=alisuntur&theme=github-dark-blue&hide_border=true"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=alisuntur&theme=github-compact&hide_border=true&area=true"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alisuntur/alisuntur/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alisuntur/alisuntur/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/alisuntur/alisuntur/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
-
----
-
-## `$ current_status`
-
-```javascript
-const ali = {
-  role: "MIS Graduate & Software Developer",
-  interests: [
-    "Data Analytics",
-    "Backend Engineering",
-    "Artificial Intelligence",
-    "Enterprise Software",
-    "Decision Support Systems"
-  ],
-
-  building: "Useful software for real-world problems",
-
-  goals: {
-    career: "Data / Business Analytics & Software Engineering",
-    research: "AI, ML & Intelligent Systems",
-    philosophy: "Learn → Build → Measure → Improve"
-  }
-};
+KARİYER
+└── Junior / Entry-Level iş fırsatları
 ```
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
 
-<a href="https://www.linkedin.com/in/alisuntur/">
-  <img src="https://img.shields.io/badge/LinkedIn-Ali%20Suntur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+## 🤝 Bağlantı Kuralım
 
-<a href="mailto:sunturali07@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+Şu anda özellikle
 
-<a href="https://github.com/alisuntur">
-  <img src="https://img.shields.io/badge/GitHub-alisuntur-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Data Analytics · Business Analysis · Enterprise Systems**
+
+**Software Development · Information Technology**
+
+alanlarında junior pozisyonlara ve profesyonel
+iş birliklerine açığım.
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bağlantı%20Kuralım-315E89?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alisuntur)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Web%20Sitem-334155?style=for-the-badge&logo=githubpages&logoColor=white)](https://alisuntur.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-Projelerim-24292E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alisuntur?tab=repositories)
+
+<br>
+
+*"Success is the best answer to those who doubted you."*
+
+**Profilimi ziyaret ettiğiniz için teşekkürler.**
 
 </div>
-
-<br/>
-
-<div align="center">
-
-### `Business understanding + Engineering + Data = Better Decisions`
-
-<i>Building, learning and exploring from Antalya, Türkiye 🇹🇷</i>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,50:0969DA,100:0D1117&height=120&section=footer"/>
