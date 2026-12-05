@@ -21,31 +21,11 @@ gerçek problemlere analitik ve teknoloji odaklı çözümler geliştirmeyi sevi
 
 ## 👨‍💻 Hakkımda
 
-```text
-🎓 Pamukkale Üniversitesi - Yönetim Bilişim Sistemleri (2022-2026)
-🎓 Bilgisayar Mühendisliği - Yan Dal
-📚 Genel Not Ortalaması: 3.32 / 4.00
-✈️ Fraport TAV Antalya Havalimanı - Bilgi İşlem Stajı
-⚙️ Fraport TAV Antalya Havalimanı - Teknik Otomasyon Stajı
-📊 Veri analizi, iş zekâsı ve raporlama
-💻 Web, mobil ve backend uygulama geliştirme
-🧠 Makine öğrenmesi ve karar destek sistemleri
-🏢 ERP, kurumsal sistemler ve dijital dönüşüm
-🔎 Junior / Entry-Level pozisyonlara açığım
-```
+Pamukkale Üniversitesi Yönetim Bilişim Sistemleri (2022–2026) mezunuyum. Bilgisayar Mühendisliği yan dal eğitimim ve **3.32 / 4.00** genel not ortalamam bulunuyor. Fraport TAV Antalya Havalimanı'nda bilgi işlem ve teknik otomasyon stajları yaptım.
 
-İşletme ve bilişim disiplinlerini bir araya getiren eğitim
-geçmişim sayesinde teknolojiyi yalnızca yazılım geliştirme
-açısından değil, iş süreçleri, operasyonel verimlilik ve
-karar alma mekanizmaları açısından da değerlendiriyorum.
+Veri analizi, yazılım geliştirme ve iş süreçlerini bir araya getiren, ölçülebilir sonuçlar üreten projeler geliştirmeye odaklanıyorum.
 
-Gerçek sektör problemlerini ele alan, ölçülebilir sonuçlar
-üreten ve iş süreçlerine katkı sağlayan projeler geliştirmeye
-odaklanıyorum.
-
----
-
-## 🎯 Kariyer Odağım
+## Kariyer Odağım
 
 | Alan | Çalışma ve ilgi konularım |
 | :--- | :--- |
@@ -63,188 +43,71 @@ odaklanıyorum.
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### 🌱 TarımZeka
-
-**Makine Öğrenmesi ve Tarımsal Karar Destek Sistemi**
-
-Lisans bitirme projem kapsamında geliştirdiğim,
-tarımsal veriler üzerinden tahminleme ve karar destek
-süreçleri sunan web ve mobil uygulama.
-
-**Kullandığım teknolojiler**
-
-`Python` `XGBoost` `Ridge` `AHP` `FastAPI`
-`React` `Flutter` `PostgreSQL`
-
-**Proje kapsamında**
-
-- Çok kaynaklı veri entegrasyonu
-- Keşifsel veri analizi (EDA)
-- Özellik mühendisliği
-- Makine öğrenmesi
-- Tarımsal tahminleme
-- Çok kriterli karar verme
-- Model performans değerlendirmesi
-- Web ve mobil uygulama geliştirme
-
-**Model sonuçları**
-
-| Metrik | Sonuç |
-| :--- | ---: |
-| R² | 0.9205 |
-| SMAPE | %21.02 |
-| WAPE | %21.82 |
-| Backtest Top-1 | %82.72 |
-| Backtest Top-3 | %98.52 |
-
-[**Web & Data Repository →**](https://github.com/alisuntur/tarimzeka)
-
-[**Mobile Repository →**](https://github.com/alisuntur/tarimzekamobil)
-
+<h3>🌱 TarımZeka</h3>
+<p><strong>Makine Öğrenmesi ve Tarımsal Karar Destek Sistemi</strong></p>
+<p>Lisans bitirme projem: tarımsal veriler üzerinden tahminleme ve karar desteği sunan web ve mobil uygulama.</p>
+<p><code>Python</code> <code>XGBoost</code> <code>Ridge</code> <code>AHP</code> <code>FastAPI</code> <code>React</code> <code>Flutter</code> <code>PostgreSQL</code></p>
+<ul>
+<li>Çok kaynaklı veri entegrasyonu, EDA ve özellik mühendisliği</li>
+<li>Tarımsal tahminleme ve çok kriterli karar verme</li>
+<li>Model değerlendirmesi, web ve mobil geliştirme</li>
+</ul>
+<table>
+<tr><th>Metrik</th><th>Sonuç</th></tr>
+<tr><td>R²</td><td>0.9205</td></tr>
+<tr><td>SMAPE</td><td>%21.02</td></tr>
+<tr><td>WAPE</td><td>%21.82</td></tr>
+<tr><td>Backtest Top-1</td><td>%82.72</td></tr>
+<tr><td>Backtest Top-3</td><td>%98.52</td></tr>
+</table>
+<p><a href="https://github.com/alisuntur/tarimzeka">Web & Data →</a> · <a href="https://github.com/alisuntur/tarimzekamobil">Mobile →</a></p>
 </td>
-
 <td width="50%" valign="top">
-
-### ⚙️ TechOps Management System
-
-**Teknik Operasyon ve Bakım Yönetim Sistemi**
-
-Fraport TAV Antalya Havalimanı'ndaki teknik otomasyon
-stajım kapsamında geliştirdiğim operasyon ve bakım
-yönetim uygulaması.
-
-**Kullandığım teknolojiler**
-
-`C#` `.NET 9` `ASP.NET Core Web API`
-`React` `TypeScript` `EF Core`
-`PostgreSQL` `Docker`
-
-**Proje kapsamında**
-
-- Arıza yönetimi
-- Planlı bakım yönetimi
-- Teknik ekipman yönetimi
-- Test süreçleri
-- Vardiya devir işlemleri
-- Lokasyon yönetimi
-- Bildirim sistemi
-- JWT kimlik doğrulama
-- Audit log kayıtları
-- Entegrasyon testleri
-- Docker ile dağıtım
-
-**Odak noktası**
-
-Teknik operasyonların izlenebilirliği,
-süreç standardizasyonu ve merkezi yönetimi.
-
-[**Projeyi incele →**](https://github.com/alisuntur/staj-project)
-
+<h3>⚙️ TechOps Management System</h3>
+<p><strong>Teknik Operasyon ve Bakım Yönetim Sistemi</strong></p>
+<p>Fraport TAV Antalya Havalimanı teknik otomasyon stajım kapsamında geliştirdiğim operasyon yönetim uygulaması.</p>
+<p><code>C#</code> <code>.NET 9</code> <code>ASP.NET Core Web API</code> <code>React</code> <code>TypeScript</code> <code>EF Core</code> <code>PostgreSQL</code> <code>Docker</code></p>
+<ul>
+<li>Arıza, planlı bakım, ekipman ve lokasyon yönetimi</li>
+<li>Test süreçleri ve vardiya devir işlemleri</li>
+<li>Bildirimler, JWT kimlik doğrulama ve audit log</li>
+<li>Entegrasyon testleri ve Docker ile dağıtım</li>
+</ul>
+<p><strong>Odak:</strong> İzlenebilirlik, süreç standardizasyonu ve merkezi yönetim.</p>
+<p><a href="https://github.com/alisuntur/staj-project">Projeyi incele →</a></p>
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
-
-### ✈️ Airport IT Operations Analytics
-
-**IT Operasyonları ve Hizmet Performansı Analizi**
-
-Havalimanı bilgi işlem operasyonları senaryosu
-üzerinden geliştirdiğim veri analizi ve
-interaktif raporlama projesi.
-
-**Kullandığım teknolojiler**
-
-`Python` `Pandas` `Streamlit` `Plotly`
-
-**Veri seti**
-
-10.000 IT destek talebi
-
-**Proje kapsamında**
-
-- IT destek taleplerinin analizi
-- SLA performans ölçümü
-- Çözüm sürelerinin incelenmesi
-- Talep kategorilerinin analizi
-- Operasyonel KPI takibi
-- İnteraktif dashboard
-- Performans raporlaması
-
-**Odak noktası**
-
-Veriye dayalı IT hizmet yönetimi ve
-operasyonel performans değerlendirmesi.
-
-[**Projeyi incele →**](https://github.com/alisuntur/airport-it-operations-analytics-dashboard)
-
+<h3>✈️ Airport IT Operations Analytics</h3>
+<p><strong>IT Operasyonları ve Hizmet Performansı Analizi</strong></p>
+<p>Havalimanı IT operasyonları senaryosunda 10.000 destek talebi üzerinden veri analizi ve interaktif raporlama.</p>
+<p><code>Python</code> <code>Pandas</code> <code>Streamlit</code> <code>Plotly</code></p>
+<ul>
+<li>SLA performansı, çözüm süreleri ve talep kategorileri</li>
+<li>Operasyonel KPI takibi ve interaktif dashboard</li>
+</ul>
+<p><a href="https://github.com/alisuntur/airport-it-operations-analytics-dashboard">Projeyi incele →</a></p>
 </td>
-
 <td width="50%" valign="top">
-
-### 📦 Inventory Management System
-
-**Stok ve Envanter Yönetim Sistemi**
-
-İşletmelerin ürün ve stok hareketlerini
-merkezi olarak yönetebilmesi amacıyla
-geliştirdiğim web uygulaması.
-
-**Kullandığım teknolojiler**
-
-`React` `Node.js` `PostgreSQL`
-
-**Proje kapsamında**
-
-- Ürün yönetimi
-- Stok ve envanter takibi
-- İlişkisel veritabanı tasarımı
-- CRUD işlemleri
-- İstemci-sunucu mimarisi
-- İş süreçlerinin dijitalleştirilmesi
-
-**Odak noktası**
-
-Stok kontrolü, veri bütünlüğü ve
-operasyonel süreçlerin yönetimi.
-
-[**Projeyi incele →**](https://github.com/alisuntur/inventory-management-system)
-
+<h3>📦 Inventory Management System</h3>
+<p><strong>Stok ve Envanter Yönetim Sistemi</strong></p>
+<p>Ürün ve stok hareketlerini merkezi olarak yönetmeye yönelik web uygulaması.</p>
+<p><code>React</code> <code>Node.js</code> <code>PostgreSQL</code></p>
+<ul>
+<li>Ürün yönetimi, stok takibi ve CRUD işlemleri</li>
+<li>İlişkisel veritabanı ve istemci-sunucu mimarisi</li>
+<li>Veri bütünlüğü ve süreçlerin dijitalleştirilmesi</li>
+</ul>
+<p><a href="https://github.com/alisuntur/inventory-management-system">Projeyi incele →</a></p>
 </td>
 </tr>
-
 <tr>
 <td colspan="2" valign="top">
-
-### 🚚 Eco-Route — Route Optimization
-
-**Yöneylem Araştırması ve Rota Optimizasyonu**
-
-Gezgin Satıcı Problemi (Traveling Salesman Problem)
-üzerinden rota optimizasyonunu ele aldığım çalışma.
-
-**Kullandığım teknolojiler**
-
-`Python` `Google OR-Tools` `TSP` `Optimization`
-
-**Proje kapsamında**
-
-- Matematiksel problem modelleme
-- Rota optimizasyonu
-- Mesafe minimizasyonu
-- Kombinatoryal optimizasyon
-- Algoritmik problem çözme
-- Operasyon araştırması
-
-**Odak noktası**
-
-Lojistik ve operasyon süreçlerinde kaynakların
-verimli kullanılmasına yönelik optimizasyon yöntemleri.
-
-[**Projeyi incele →**](https://github.com/alisuntur/TSP-OR-Tools)
-
+<h3>🚚 Eco-Route — Route Optimization</h3>
+<p>Gezgin Satıcı Problemi (TSP) üzerinden rota optimizasyonu, matematiksel modelleme ve mesafe minimizasyonu.</p>
+<p><code>Python</code> <code>Google OR-Tools</code> <code>TSP</code> <code>Optimization</code></p>
+<p><a href="https://github.com/alisuntur/TSP-OR-Tools">Projeyi incele →</a></p>
 </td>
 </tr>
 </table>
@@ -324,75 +187,25 @@ verimli kullanılmasına yönelik optimizasyon yöntemleri.
 
 ## 🏢 Profesyonel Deneyim
 
-### ✈️ Fraport TAV Antalya Havalimanı
+### Fraport TAV Antalya Havalimanı
+**Teknik Otomasyon Stajyeri | Ağustos – Eylül 2026**
 
-**Teknik Otomasyon Stajyeri | Ağustos - Eylül 2026**
+BMS, SCADA, enerji yönetimi, jeneratör ve UPS sistemleri, bakım ve arıza süreçleri, ISO 27001 süreçleri ve operasyon yönetim yazılımı geliştirme.
 
-Teknik otomasyon, enerji yönetimi ve havalimanı
-operasyonlarında kullanılan sistemleri inceleme,
-teknik süreçlere yönelik yazılım geliştirme
-fırsatı buldum.
+**Bilgi İşlem Stajyeri | Ağustos – Eylül 2024**
 
-**Deneyim ve gözlem alanlarım**
+Son kullanıcı teknik desteği, donanım ve yazılım sorunlarının giderilmesi, kurumsal IT operasyonları, ağ ve sistem altyapısı.
 
-- Bina yönetim sistemleri (BMS)
-- SCADA ve otomasyon sistemleri
-- Enerji yönetimi ve kritik altyapılar
-- Teknik bakım ve arıza süreçleri
-- Jeneratör ve UPS sistemleri
-- Teknik operasyonların dijitalleştirilmesi
-- Kurumsal bilgi güvenliği ve ISO 27001 süreçleri
-- Operasyon yönetim yazılımı geliştirme
+### Pamukkale Üniversitesi
+**SKS Destek Birimi – Part-Time | Kasım 2025 – Mayıs 2026**
 
-`BMS` `SCADA` `Automation` `Energy Management`
-`Operational Technology` `Software Development`
-
----
-
-### ✈️ Fraport TAV Antalya Havalimanı
-
-**Bilgi İşlem Stajyeri | Ağustos - Eylül 2024**
-
-Kurumsal bilgi işlem altyapısı ve son kullanıcı
-teknik destek süreçlerinde deneyim kazandım.
-
-**Deneyim alanlarım**
-
-- Son kullanıcı teknik desteği
-- Donanım ve yazılım sorunlarının giderilmesi
-- Kurumsal IT operasyonları
-- Bilgisayar ve çevre birimleri
-- Ağ ve sistem altyapısı
-
-`IT Support` `Helpdesk` `Troubleshooting`
-`IT Infrastructure` `Technical Support`
-
----
-
-### 🏛️ Pamukkale Üniversitesi
-
-**SKS Destek Birimi - Part-Time | Kasım 2025 - Mayıs 2026**
-
-Üniversitenin Sağlık, Kültür ve Spor Daire Başkanlığı
-bünyesinde destek biriminde görev aldım.
-
-**Deneyim alanlarım**
-
-- Envanter ve depo sayımı
-- Excel ile veri düzenleme
-- Kayıt ve takip işlemleri
-- İdari ve operasyonel süreçlere destek
-
-`Microsoft Excel` `Inventory` `Data Management`
-`Operational Support`
+Envanter ve depo sayımı, Excel ile veri düzenleme, kayıt ve takip işlemleri, idari ve operasyonel destek.
 
 ---
 
 ## 📊 Veri Analizi ve İş Analizi Yaklaşımım
 
-Bir veri analizi projesinde yalnızca teknik çıktılara
-değil, elde edilen sonuçların işletmeler için
-ne ifade ettiğine de odaklanıyorum.
+Teknik çıktılar kadar sonuçların iş süreçleri ve karar alma üzerindeki etkisine de odaklanıyorum.
 
 ```mermaid
 flowchart LR
@@ -406,58 +219,13 @@ flowchart LR
     G --> H[Karar Destek]
 ```
 
-**Çalışma ve ilgi alanlarım**
+## 🌐 İlgi Alanlarım ve Şu Sıralar
 
-- Exploratory Data Analysis (EDA)
-- Data Cleaning & Transformation
-- KPI & Performance Analysis
-- Dashboard Development
-- Business Intelligence
-- Predictive Analytics
-- Business Process Analysis
-- Requirements Analysis
-- Decision Support Systems
-- Operational Analytics
-- Optimization
+**Sektörler:** Havacılık, turizm, kurumsal teknoloji, enerji ve otomasyon, finans, yazılım ve IT.
 
----
-
-## 🌐 İlgilendiğim Sektörler
-
-![Aviation](https://img.shields.io/badge/Aviation-1E3A5F?style=for-the-badge)
-![Tourism](https://img.shields.io/badge/Tourism%20%26%20Hospitality-36765B?style=for-the-badge)
-![Enterprise](https://img.shields.io/badge/Enterprise%20Technology-475569?style=for-the-badge)
-![Energy](https://img.shields.io/badge/Energy%20%26%20Automation-B58B35?style=for-the-badge)
-![Finance](https://img.shields.io/badge/Banking%20%26%20Finance-334155?style=for-the-badge)
-![Software](https://img.shields.io/badge/Software%20%26%20IT-2563EB?style=for-the-badge)
-
----
-
-## 📚 Şu Sıralar
-
-```text
-ÖĞRENİYORUM
-├── İleri SQL ve veri analizi
-├── Power BI ve iş zekâsı
-├── ASP.NET Core ve backend mimarileri
-└── ERP ve kurumsal iş süreçleri
-
-GELİŞTİRİYORUM
-├── Sektör odaklı veri analizi projeleri
-├── İnteraktif dashboard ve raporlama uygulamaları
-├── Web ve mobil uygulamalar
-└── Profesyonel portfolyom
-
-ARAŞTIRIYORUM
-├── Makine öğrenmesi ve tahminleme
-├── İş analizi ve karar destek sistemleri
-├── Yapay zekâ ve dijital dönüşüm
-├── Operasyon araştırması ve optimizasyon
-└── Akademik araştırma ve yüksek lisans
-
-KARİYER
-└── Junior / Entry-Level iş fırsatları
-```
+- **Öğreniyorum:** İleri SQL, Power BI, ASP.NET Core, ERP ve kurumsal iş süreçleri.
+- **Geliştiriyorum:** Sektör odaklı analiz projeleri, dashboard, web ve mobil uygulamalar.
+- **Araştırıyorum:** Makine öğrenmesi, karar destek, optimizasyon ve akademik araştırma.
 
 ---
 
@@ -465,25 +233,10 @@ KARİYER
 
 ## 🤝 Bağlantı Kuralım
 
-Şu anda özellikle
-
-**Data Analytics · Business Analysis · Enterprise Systems**
-
-**Software Development · Information Technology**
-
-alanlarında junior pozisyonlara ve profesyonel
-iş birliklerine açığım.
-
-<br>
+Junior / Entry-Level pozisyonlara ve profesyonel iş birliklerine açığım.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bağlantı%20Kuralım-315E89?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alisuntur)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Web%20Sitem-334155?style=for-the-badge&logo=githubpages&logoColor=white)](https://alisuntur.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Projelerim-24292E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alisuntur?tab=repositories)
-
-<br>
-
-*"Success is the best answer to those who doubted you."*
-
-**Profilimi ziyaret ettiğiniz için teşekkürler.**
 
 </div>
